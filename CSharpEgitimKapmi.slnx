@@ -1,4 +1,8 @@
 <Solution>
   <Project Path="01_MainSubjects/01_MainSubjects.csproj" Id="457fd90c-bfe7-4f4a-9f38-97e3e7a12af4" />
   <Project Path="02_Variables/02_Variables.csproj" Id="bdc5fc41-1eb3-4161-ad7a-7c3076aec827" />
+  <Project Path="03_MakingDecision/03_MakingDecision.csproj" Id="01c501e5-f8e3-45ae-bae0-42c05399815c" />
+  <Project Path="04_Loops/04_Loops.csproj" Id="e68ab065-81cf-4bc9-95cf-52125488fe0b" />
+  <Project Path="05_LoopsWithStars/05_LoopsWithStars.csproj" Id="5b217f93-f2b8-41fa-959b-5929970ca15a" />
+  <Project Path="06_Arrays/06_Arrays.csproj" Id="7178b1c3-0a81-4a0a-a48a-0ceb92cd8767" />
 </Solution>

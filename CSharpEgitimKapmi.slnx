@@ -5,4 +5,5 @@
   <Project Path="04_Loops/04_Loops.csproj" Id="e68ab065-81cf-4bc9-95cf-52125488fe0b" />
   <Project Path="05_LoopsWithStars/05_LoopsWithStars.csproj" Id="5b217f93-f2b8-41fa-959b-5929970ca15a" />
   <Project Path="06_Arrays/06_Arrays.csproj" Id="7178b1c3-0a81-4a0a-a48a-0ceb92cd8767" />
+  <Project Path="07_ForeachLoop/07_ForeachLoop.csproj" Id="b6ce70a3-00dd-4ffb-8631-2dee84f126cc" />
 </Solution>
